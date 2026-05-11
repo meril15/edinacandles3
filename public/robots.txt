@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://zany-lavish-kingfisher-u26ry9.teleporthq.app/sitemap.xml
