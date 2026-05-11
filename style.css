@@ -1165,6 +1165,7 @@
   overflow: hidden;
   position: relative;
   min-height: calc(100vh - 81px);
+  min-height: calc(100svh - 81px);
   align-items: center;
   background-color: var(--color-surface);
 }
